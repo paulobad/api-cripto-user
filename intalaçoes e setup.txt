@@ -1,0 +1,20 @@
+1.Clone and setup:
+
+git clone <your-repository>
+cd trading-bot
+
+
+2.Backend setup
+cd backend
+pip install -r requirements.txt
+# Edit config.py with your Bybit API keys
+python app.py
+
+
+3.Frontend setup:
+cd frontend
+npm install
+npm start
+
+4.Docker deployment:
+docker-compose up -d
